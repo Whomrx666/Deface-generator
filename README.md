@@ -1,13 +1,13 @@
 # Deface Generator
-![deface generator preview](deface-generator.jpg)
+![deface generator preview](Deface-generator.jpg)
 
 <p align="center">
-  <strong>HTML Deface Theme Generator – 10 Themes + 10 Backgrounds (Fully Responsive)</strong><br>
-  <em>"Craft the visual statement. Own the screen." – Mr.X</em>
+  <strong>HTML Deface Theme Generator â€“ 10 Themes + 10 Backgrounds (Fully Responsive)</strong><br>
+  <em>"Craft the visual statement. Own the screen." â€“ Mr.X</em>
 </p>
 
 ## Introduction
-**Deface Generator** is a lightweight, interactive HTML template generator built for designers, security researchers, and educational demonstrations. It generates a fully responsive single-file HTML page with **10 customizable cyberpunk/retro themes**, **10 dynamic animated backgrounds**, **10 status messages**, custom logo support (local file embedded as Base64 or remote URL), and personalizable text fields (Hacked By, Hacker Alias, Quote/Message, Team, Greetz, and Contact). Powered purely by Python's standard library, it runs smoothly on **Termux (Android)**, Linux, Windows, and macOS—**no root required** and **no external dependencies needed**.
+**Deface Generator** is a lightweight, interactive HTML template generator built for designers, security researchers, and educational demonstrations. It generates a fully responsive single-file HTML page with **10 customizable cyberpunk/retro themes**, **10 dynamic animated backgrounds**, **10 status messages**, custom logo support (local file embedded as Base64 or remote URL), and personalizable text fields (Hacked By, Hacker Alias, Quote/Message, Team, Greetz, and Contact). Powered purely by Python's standard library, it runs smoothly on **Termux (Android)**, Linux, Windows, and macOSâ€”**no root required** and **no external dependencies needed**.
 
 ## Installation
 ```bash
@@ -23,17 +23,17 @@ $ python3 deface-generator.py
 ```
 
 ## Features
-- **10 Fully Responsive Themes** – Cyberpunk Neon, Dark Minimalist, Retro Vaporwave, Hacker Terminal, Glitch Art, Galactic Space, Nature Green, Military Camo, Anime Pop, and Steampunk.
-- **10 Dynamic Backgrounds** – Matrix Rain, Binary Rain, Static Glitch, Cyber Grid 3D, Neon Particles, Honeycomb Hex, Digital Raindrops, Pulsing Circles, Falling Code, and Static Neon Glow (plus option `0` for none).
-- **10 Status Messages** – Selectable system status badges (`SYSTEM BREACHED`, `ACCESS GRANTED`, `SYS HACKED`, `DEFACED SUCCESSFULLY`, `ROOT SHELL OBTAINED`, `BACKDOOR INSTALLED`, `FIREWALL DISABLED`, `SECURITY COMPROMISED`, `SHELL UPLOADED`, `DOMAIN OWNED`).
-- **Flexible Logo Handler** – Embed a local image file (auto-converted to Base64 with MIME detection), use a remote image URL, or omit the logo entirely.
-- **Responsive Mobile-Friendly Layout** – Uses CSS `clamp()`, flexible grid, and `@media` queries so the template looks clean on both phones and desktops.
-- **Google Fonts Integration** – Each theme automatically loads matching heading and body fonts (Orbitron, Playfair Display, Pacifico, Monoton, Audiowide, Lobster, Bangers, Cinzel, etc.).
-- **Glitch & Pulse Animations** – Built-in CSS keyframe animations for logos, containers, and the Glitch Art theme.
-- **Cross-Platform Smart Paths** – Automatically suggests `/sdcard/Download` on Termux (Android) or `Desktop` / current directory on Windows and Linux.
-- **Filename Sanitizer** – Automatically ensures `.html` extension and cleans unsafe characters.
-- **Cyberpunk Terminal UI** – Neon ASCII banner, animated loading bar, color-coded prompts, and a stylish "Exit Sequence" animation.
-- **Zero Dependencies** – Uses only built-in Python modules (`os`, `sys`, `html`, `time`, `base64`, `mimetypes`, `re`).
+- **10 Fully Responsive Themes** â€“ Cyberpunk Neon, Dark Minimalist, Retro Vaporwave, Hacker Terminal, Glitch Art, Galactic Space, Nature Green, Military Camo, Anime Pop, and Steampunk.
+- **10 Dynamic Backgrounds** â€“ Matrix Rain, Binary Rain, Static Glitch, Cyber Grid 3D, Neon Particles, Honeycomb Hex, Digital Raindrops, Pulsing Circles, Falling Code, and Static Neon Glow (plus option `0` for none).
+- **10 Status Messages** â€“ Selectable system status badges (`SYSTEM BREACHED`, `ACCESS GRANTED`, `SYS HACKED`, `DEFACED SUCCESSFULLY`, `ROOT SHELL OBTAINED`, `BACKDOOR INSTALLED`, `FIREWALL DISABLED`, `SECURITY COMPROMISED`, `SHELL UPLOADED`, `DOMAIN OWNED`).
+- **Flexible Logo Handler** â€“ Embed a local image file (auto-converted to Base64 with MIME detection), use a remote image URL, or omit the logo entirely.
+- **Responsive Mobile-Friendly Layout** â€“ Uses CSS `clamp()`, flexible grid, and `@media` queries so the template looks clean on both phones and desktops.
+- **Google Fonts Integration** â€“ Each theme automatically loads matching heading and body fonts (Orbitron, Playfair Display, Pacifico, Monoton, Audiowide, Lobster, Bangers, Cinzel, etc.).
+- **Glitch & Pulse Animations** â€“ Built-in CSS keyframe animations for logos, containers, and the Glitch Art theme.
+- **Cross-Platform Smart Paths** â€“ Automatically suggests `/sdcard/Download` on Termux (Android) or `Desktop` / current directory on Windows and Linux.
+- **Filename Sanitizer** â€“ Automatically ensures `.html` extension and cleans unsafe characters.
+- **Cyberpunk Terminal UI** â€“ Neon ASCII banner, animated loading bar, color-coded prompts, and a stylish "Exit Sequence" animation.
+- **Zero Dependencies** â€“ Uses only built-in Python modules (`os`, `sys`, `html`, `time`, `base64`, `mimetypes`, `re`).
 
 ## Menu Options & Flow
 | Step | Prompt | Description |
@@ -44,10 +44,10 @@ $ python3 deface-generator.py
 | 4 | Team name | Team/group name displayed in info grid |
 | 5 | Greetz (shoutout) | Shoutout list |
 | 6 | Contact info | Contact link or handle |
-| 7 | Choose Logo Source | `0` No logo · `1` Local file (Base64) · `2` Image URL |
-| 8 | Select Theme | Choose theme number `1–10` |
-| 9 | Select Status Message | Choose status number `1–10` |
-| 10 | Select Background | Choose background number `0–10` |
+| 7 | Choose Logo Source | `0` No logo Â· `1` Local file (Base64) Â· `2` Image URL |
+| 8 | Select Theme | Choose theme number `1â€“10` |
+| 9 | Select Status Message | Choose status number `1â€“10` |
+| 10 | Select Background | Choose background number `0â€“10` |
 | 11 | Save HTML file now? | `y` to save, `n` to cancel |
 | 12 | File name & Folder | Custom filename (auto `.html`) and target directory |
 
@@ -83,12 +83,12 @@ $ python3 deface-generator.py
 ## Instructions
 1. **Install** the tool using the commands above.
 2. **Run** `python3 deface-generator.py` to launch the interactive generator.
-3. **Fill in custom fields** – Hacked By, Alias, Message, Team, Greetz, and Contact (all fields are optional; press Enter to leave blank).
-4. **Choose a logo source** – Select `1` for a local image path (embedded as Base64), `2` for a URL, or `0` for no logo.
-5. **Select theme, status, and background** – Pick numbers from the displayed lists.
-6. **Save the output** – Confirm with `y`, enter a filename (default `deface.html`), and specify the destination folder (defaults to `/sdcard/Download` on Termux or current directory on desktop).
-7. **Open in browser** – View the generated responsive HTML file in Chrome, Firefox, or any modern browser.
-8. **Exit** – Press Enter to trigger the stylish exit sequence and close the program safely.
+3. **Fill in custom fields** â€“ Hacked By, Alias, Message, Team, Greetz, and Contact (all fields are optional; press Enter to leave blank).
+4. **Choose a logo source** â€“ Select `1` for a local image path (embedded as Base64), `2` for a URL, or `0` for no logo.
+5. **Select theme, status, and background** â€“ Pick numbers from the displayed lists.
+6. **Save the output** â€“ Confirm with `y`, enter a filename (default `deface.html`), and specify the destination folder (defaults to `/sdcard/Download` on Termux or current directory on desktop).
+7. **Open in browser** â€“ View the generated responsive HTML file in Chrome, Firefox, or any modern browser.
+8. **Exit** â€“ Press Enter to trigger the stylish exit sequence and close the program safely.
 
 ## Observation
 This tool is intended strictly for **educational, design, and authorized template creation purposes only**. It generates static HTML templates and does not perform any network attacks, unauthorized access, or system modifications. Using generated pages to deface, mislead, or damage systems without explicit written permission is illegal and unethical. The author assumes no responsibility for any misuse, damage, or legal consequences arising from the use of this tool.
