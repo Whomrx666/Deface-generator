@@ -15,6 +15,7 @@ $ pkg update -y && pkg upgrade -y
 $ pkg install git python -y
 $ git clone https://github.com/Whomrx666/Deface-generator.git
 $ cd Deface-generator
+$ python3 install.py
 ```
 
 ## Run manually
